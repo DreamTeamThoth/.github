@@ -74,42 +74,6 @@ Thoth turns studying into a game. A student works through short lessons built fr
 | Learn the Git workflow and CI/CD | [`docs/GITHUB.md`](https://github.com/DreamTeamThoth/Thoth-Agents/blob/main/docs/GITHUB.md) |
 | Try the experimental version | [`Thoth-Concept/docs/CONCEPT.md`](https://github.com/DreamTeamThoth/Thoth-Concept/blob/main/docs/CONCEPT.md) |
 
-## 🚀 Running Thoth locally
-
-You need **JDK 25**, **Docker**, **Node.js** and **Expo Go** on a phone. Clone `Thoth-Backend` and `Thoth-Mobile` next to each other.
-
-```bash
-# Backend: PostgreSQL + Mailpit, then the API on :8080
-cd Thoth-Backend
-docker compose -f infra/docker-compose.yml up -d
-./gradlew bootRun
-
-# Mobile: point the app at the API, then scan the QR code with Expo Go
-cd ../Thoth-Mobile
-npm install
-cp .env.example .env   # set EXPO_PUBLIC_API_URL
-npx expo start
-```
-
-| Service | Address |
-|---|---|
-| API | http://localhost:8080 |
-| Swagger UI | http://localhost:8080/swagger-ui.html |
-| Mailpit (local emails, verification codes) | http://localhost:8025 |
-
-Each repository's README has the one-click IntelliJ blocks, tests and reports.
-
-## 🔀 How we work
-
-We follow **GitHub Flow** across every repository:
-
-- **One task = one branch = one pull request.** Never two tasks on a branch, never work on `main`.
-- **Branch names:** `<type>/<issue>-<short-description>`, e.g. `feat/15-session-and-home`.
-- **Types:** `feat/` · `fix/` · `chore/` · `docs/` (and `exp/` in Thoth-Concept).
-- **Commit and PR titles** carry the task from the board, e.g. `[M1.1] API client and error model`.
-- **Test first, suite green.** Every commit holds a test with its code.
-- **Every PR targets `main`** and closes its issue (`Closes #<issue>`).
-
 ## 🧪 Quality
 
 - **Unit and integration tests**: JUnit with Testcontainers on the backend, Jest with React Native Testing Library on mobile
