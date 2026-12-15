@@ -4,7 +4,7 @@
 
 **Thoth** — a gamified study app for higher-education students.
 
-Course material is split into short, quiz-style lessons, and progress is rewarded with XP, levels, achievements and rankings — in the spirit of Duolingo, built for university courses.
+Course material is split into short, quiz-style lessons, and progress is rewarded with XP, levels, achievements and rankings — built for university students and self learning people.
 
 ![Java](https://img.shields.io/badge/Java_25-ED8B00?logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot_4-6DB33F?logo=springboot&logoColor=white)
